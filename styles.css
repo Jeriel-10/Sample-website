@@ -1,0 +1,74 @@
+.search-box {
+    transition: all 0.3s ease;
+}
+
+.search-box:focus {
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.3);
+}
+
+.tab-trigger {
+    transition: all 0.3s ease;
+}
+
+.tab-trigger.active {
+    background-color: #4f46e5;
+    color: white;
+}
+
+.progress-bar {
+    transition: width 0.5s ease;
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.shadow-card-hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.auth-tab {
+    transition: all 0.3s ease;
+}
+
+.auth-tab.bg-indigo-600 {
+    background-color: #4f46e5;
+    color: white;
+}
+
+.error, .success {
+    transition: opacity 0.3s ease;
+}
+
+.error:not(.hidden), .success:not(.hidden) {
+    opacity: 1;
+}
+
+.border-green-500 {
+    border-color: #10b981;
+}
+
+.border-red-500 {
+    border-color: #ef4444;
+}
+
+.bg-green-100 {
+    background-color: #d1fae5;
+}
+
+.text-green-800 {
+    color: #065f46;
+}
+
+.bg-red-100 {
+    background-color: #fee2e2;
+}
+
+.text-red-800 {
+    color: #991b1b;
+}

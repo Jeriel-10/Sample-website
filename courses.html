@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnify - Courses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-indigo-600 text-white p-4 sticky top-0 z-10">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="rounded-lg bg-gradient-to-br from-indigo-600 to-indigo-800 p-2">
+                    <svg class="h-5 w-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.747 0-3.332.477-4.5 1.253" />
+                    </svg>
+                </div>
+                <span class="text-xl font-bold">Learnify</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="courses.html" class="hover:text-indigo-200">Courses</a>
+                <a href="dashboard.html" class="hover:text-indigo-200">Dashboard</a>
+                <a href="auth.html" class="hover:text-indigo-200">Login/Signup</a>
+                <button id="dashboard-toggle" class="md:hidden focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-12 bg-gradient-to-br from-indigo-600/10 to-indigo-800/10">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Explore Our Courses</h1>
+            <p class="text-lg text-gray-600">Find the perfect course to advance your career</p>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="py-12">
+        <div class="container mx-auto px-4">
+            <div class="mb-8">
+                <div class="mb-6">
+                    <input type="text" id="course-search" class="search-box w-full max-w-md p-2 rounded-lg border border-gray-300 focus:outline-none focus:border-indigo-600" placeholder="Search courses...">
+                </div>
+                <div class="tabs flex flex-wrap gap-2 w-full sm:w-auto">
+                    <button class="tab-trigger px-4 py-2 rounded-lg bg-gray-200 hover:bg-gray-300" data-category="all">All Courses</button>
+                    <button class="tab-trigger px-4 py-2 rounded-lg bg-gray-200 hover:bg-gray-300" data-category="development">Development</button>
+                    <button class="tab-trigger px-4 py-2 rounded-lg bg-gray-200 hover:bg-gray-300" data-category="data science">Data Science</button>
+                    <button class="tab-trigger px-4 py-2 rounded-lg bg-gray-200 hover:bg-gray-300" data-category="design">Design</button>
+                    <button class="tab-trigger px-4 py-2 rounded-lg bg-gray-200 hover:bg-gray-300" data-category="marketing">Marketing</button>
+                </div>
+            </div>
+            <div id="course-list" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <div class="course-card bg-white p-4 rounded-lg shadow-md" data-category="Development">
+                    <img src="https://via.placeholder.com/300x150?text=Web+Development" alt="Web Development" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold">Complete Web Development Bootcamp</h3>
+                    <p class="text-gray-600 mb-2">Sarah Johnson</p>
+                    <div class="flex items-center gap-2 mb-2">
+                        <svg class="h-5 w-5 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.15c.969 0 1.371 1.24.588 1.81l-3.357 2.44a1 1 0 00-.364 1.118l1.287 3.97c.3.921-.755 1.688-1.54 1.118l-3.357-2.44a1 1 0 00-1.175 0l-3.357 2.44c-.784.57-1.838-.197-1.54-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 8.397c-.784-.57-.38-1.81.588-1.81h4.15a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                        <span>4.8</span>
+                    </div>
+                    <p class="text-gray-600 mb-2">15,420 students</p>
+                    <p class="text-gray-600 mb-4">24h</p>
+                    <p class="font-bold text-indigo-600 mb-4">$79.99</p>
+                    <a href="course-detail.html" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 block text-center">View Course</a>
+                </div>
+                <div class="course-card bg-white p-4 rounded-lg shadow-md" data-category="Data Science">
+                    <img src="https://via.placeholder.com/300x150?text=Data+Science" alt="Data Science" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold">Data Science & Machine Learning</h3>
+                    <p class="text-gray-600 mb-2">Dr. Michael Chen</p>
+                    <div class="flex items-center gap-2 mb-2">
+                        <svg class="h-5 w-5 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.15c.969 0 1.371 1.24.588 1.81l-3.357 2.44a1 1 0 00-.364 1.118l1.287 3.97c.3.921-.755 1.688-1.54 1.118l-3.357-2.44a1 1 0 00-1.175 0l-3.357 2.44c-.784.57-1.838-.197-1.54-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 8.397c-.784-.57-.38-1.81.588-1.81h4.15a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                        <span>4.9</span>
+                    </div>
+                    <p class="text-gray-600 mb-2">12,350 students</p>
+                    <p class="text-gray-600 mb-4">32h</p>
+                    <p class="font-bold text-indigo-600 mb-4">$89.99</p>
+                    <a href="course-detail.html" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 block text-center">View Course</a>
+                </div>
+                <div class="course-card bg-white p-4 rounded-lg shadow-md" data-category="Design">
+                    <img src="https://via.placeholder.com/300x150?text=UI/UX+Design" alt="UI/UX Design" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold">UI/UX Design Masterclass</h3>
+                    <p class="text-gray-600 mb-2">Emma Williams</p>
+                    <div class="flex items-center gap-2 mb-2">
+                        <svg class="h-5 w-5 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.15c.969 0 1.371 1.24.588 1.81l-3.357 2.44a1 1 0 00-.364 1.118l1.287 3.97c.3.921-.755 1.688-1.54 1.118l-3.357-2.44a1 1 0 00-1.175 0l-3.357 2.44c-.784.57-1.838-.197-1.54-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 8.397c-.784-.57-.38-1.81.588-1.81h4.15a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                        <span>4.7</span>
+                    </div>
+                    <p class="text-gray-600 mb-2">9,840 students</p>
+                    <p class="text-gray-600 mb-4">18h</p>
+                    <p class="font-bold text-indigo-600 mb-4">$69.99</p>
+                    <a href="course-detail.html" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 block text-center">View Course</a>
+                </div>
+                <div class="course-card bg-white p-4 rounded-lg shadow-md" data-category="Marketing">
+                    <img src="https://via.placeholder.com/300x150?text=Marketing" alt="Marketing" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold">Digital Marketing Essentials</h3>
+                    <p class="text-gray-600 mb-2">James Miller</p>
+                    <div class="flex items-center gap-2 mb-2">
+                        <svg class="h-5 w-5 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.15c.969 0 1.371 1.24.588 1.81l-3.357 2.44a1 1 0 00-.364 1.118l1.287 3.97c.3.921-.755 1.688-1.54 1.118l-3.357-2.44a1 1 0 00-1.175 0l-3.357 2.44c-.784.57-1.838-.197-1.54-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 8.397c-.784-.57-.38-1.81.588-1.81h4.15a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                        <span>4.6</span>
+                    </div>
+                    <p class="text-gray-600 mb-2">8,560 students</p>
+                    <p class="text-gray-600 mb-4">16h</p>
+                    <p class="font-bold text-indigo-600 mb-4">$59.99</p>
+                    <a href="course-detail.html" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 block text-center">View Course</a>
+                </div>
+                <div class="course-card bg-white p-4 rounded-lg shadow-md" data-category="Development">
+                    <img src="https://via.placeholder.com/300x150?text=JavaScript" alt="JavaScript" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold">Advanced JavaScript & TypeScript</h3>
+                    <p class="text-gray-600 mb-2">Sarah Johnson</p>
+                    <div class="flex items-center gap-2 mb-2">
+                        <svg class="h-5 w-5 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.15c.969 0 1.371 1.24.588 1.81l-3.357 2.44a1 1 0 00-.364 1.118l1.287 3.97c.3.921-.755 1.688-1.54 1.118l-3.357-2.44a1 1 0 00-1.175 0l-3.357 2.44c-.784.57-1.838-.197-1.54-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 8.397c-.784-.57-.38-1.81.588-1.81h4.15a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                        <span>4.9</span>
+                    </div>
+                    <p class="text-gray-600 mb-2">11,200 students</p>
+                    <p class="text-gray-600 mb-4">28h</p>
+                    <p class="font-bold text-indigo-600 mb-4">$84.99</p>
+                    <a href="course-detail.html" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 block text-center">View Course</a>
+                </div>
+                <div class="course-card bg-white p-4 rounded-lg shadow-md" data-category="Data Science">
+                    <img src="https://via.placeholder.com/300x150?text=Python" alt="Python" class="w-full h-40 object-cover rounded-md mb-4">
+                    <h3 class="text-xl font-semibold">Python for Data Analysis</h3>
+                    <p class="text-gray-600 mb-2">Dr. Michael Chen</p>
+                    <div class="flex items-center gap-2 mb-2">
+                        <svg class="h-5 w-5 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.97a1 1 0 00.95.69h4.15c.969 0 1.371 1.24.588 1.81l-3.357 2.44a1 1 0 00-.364 1.118l1.287 3.97c.3.921-.755 1.688-1.54 1.118l-3.357-2.44a1 1 0 00-1.175 0l-3.357 2.44c-.784.57-1.838-.197-1.54-1.118l1.287-3.97a1 1 0 00-.364-1.118L2.27 8.397c-.784-.57-.38-1.81.588-1.81h4.15a1 1 0 00.95-.69l1.286-3.97z"/></svg>
+                        <span>4.8</span>
+                    </div>
+                    <p class="text-gray-600 mb-2">10,500 students</p>
+                    <p class="text-gray-600 mb-4">26h</p>
+                    <p class="font-bold text-indigo-600 mb-4">$79.99</p>
+                    <a href="course-detail.html" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700 block text-center">View Course</a>
+                </div>
+            </div>
+            <div id="no-courses" class="text-center py-12 hidden">
+                <p class="text-gray-600">No courses found in this category.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
